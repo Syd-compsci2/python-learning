@@ -1,0 +1,3 @@
+from datetime import date
+timecurrent_date = date.today()
+print("Today's date is:", current_date)
